@@ -538,7 +538,9 @@ mod tests {
         }
     }
 
-    #[repr(align(1048576))]
+    // Keep the Windows test over-aligned without requiring 1 MiB-aligned stack slots.
+    #[cfg_attr(windows, repr(align(16384)))]
+    #[cfg_attr(not(windows), repr(align(1048576)))]
     #[derive(Default, Clone, Debug)]
     struct OverAligned(u8);
 
