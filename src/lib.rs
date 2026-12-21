@@ -41,6 +41,7 @@
 //! - **[`crypto_kdf`]**: Key derivation functions
 //! - **[`crypto_kem`]**: Key encapsulation mechanisms
 //! - **[`crypto_kx`]**: Key exchange
+//! - **[`crypto_pqsign`]**: Post-quantum signatures (ML-DSA-44, SLH-DSA-SHA2-128s)
 //! - **[`crypto_pwhash`]**: Password hashing and key derivation
 //! - **[`crypto_scalarmult`]**: Elliptic curve operations
 //! - **[`crypto_secretbox`]**: Secret-key authenticated encryption
@@ -128,6 +129,7 @@ pub mod crypto_kdf;
 pub mod crypto_kem;
 pub mod crypto_kx;
 pub mod crypto_onetimeauth;
+pub mod crypto_pqsign;
 pub mod crypto_pwhash;
 pub mod crypto_scalarmult;
 pub mod crypto_secretbox;

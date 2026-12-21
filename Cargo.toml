@@ -16,10 +16,10 @@ include = [
     "README.md",
     "LICENSE",
 ]
-rust-version = "1.88.0"
+rust-version = "1.89.0"
 
 [dependencies]
-libsodium-sys-stable = "1.24.4"
+libsodium-sys-stable = "1.25.0"
 thiserror = "2.0"
 ctor = "1.0"
 libc = "0.2"
@@ -44,7 +44,7 @@ all-features = false
 targets = ["x86_64-unknown-linux-gnu"]
 
 [dev-dependencies]
-benchmark-simple = "0.2.0"
+benchmark-simple = "0.2.1"
 
 [[bench]]
 name = "crypto_benchmarks"

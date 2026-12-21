@@ -181,8 +181,8 @@
 //! - **Cofactor**: Ed25519 has a cofactor of 8, but the signature verification process ensures
 //!   that signatures are secure despite this property.
 //!
-//! - **Quantum resistance**: Ed25519 is not resistant to quantum computing attacks. For long-term
-//!   security against quantum computers, consider using post-quantum signature schemes.
+//! - **Quantum resistance**: Ed25519 is not resistant to quantum computing attacks.
+//!   If that matters to you, use [`crypto_pqsign`](crate::crypto_pqsign) instead.
 //!
 //! - **This implementation** uses constant-time operations to prevent timing attacks.
 

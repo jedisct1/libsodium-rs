@@ -26,6 +26,7 @@ _Note: This is a non-exhaustive list of the supported algorithms and operations_
   - X25519, Ed25519, Curve25519, Ristretto255
   - XSalsa20-Poly1305, XChaCha20-Poly1305
   - Key exchange with X25519 and Ed25519 conversions
+  - Post-quantum signatures with ML-DSA-44 and SLH-DSA-SHA2-128s
 - **Secret-key Cryptography**: Authenticated encryption
   - ChaCha20-Poly1305, XChaCha20-Poly1305
   - AES-256-GCM
