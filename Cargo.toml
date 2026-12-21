@@ -26,9 +26,6 @@ libc = "0.2"
 ct-codecs = "1.1.8"
 zeroize = { version = "1.9", features = ["zeroize_derive"] }
 
-[build-dependencies]
-pkg-config = "0.3"
-
 [features]
 default = []
 # Enable this feature if you want to use the latest stable version of libsodium
